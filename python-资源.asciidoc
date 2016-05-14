@@ -11,6 +11,8 @@ Python is an easy to learn language many beginners to coding choose as their fir
 ## 中文资源
   - flask非官方教材- [flask](http://www.pythondoc.com/flask-mega-tutorial/index.html)
 
+  - 玩蛇网-[python源程序](http://www.iplaypython.com/code/)
+
 ## Platform for Python Tutorials
   - [Bucky's Room](https://buckysroom.org/videos.php?cat=98)
   - [Think Python](http://www.greenteapress.com/thinkpython/)
